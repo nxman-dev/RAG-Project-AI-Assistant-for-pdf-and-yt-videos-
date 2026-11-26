@@ -233,7 +233,7 @@ Render redeploys automatically on save.
 
 ## 👤 Author
 
-**Ijaz Ullah Khan**
+**Ijaz Ullah Khan** and **Nouman Naeem Akhund Kheel**
 KPITB AI Program
 
 ---
